@@ -10,9 +10,18 @@ let package = Package(
             targets: ["BoostIntrusive"]
         )
     ],
+    dependencies: [
+        .package(
+            url: "https://github.com/aleksey-golovanov/boost-move-spm.git",
+            from: "1.89.0"
+        ),
+    ],
     targets: [
         .target(
             name: "BoostIntrusive",
+            dependencies: [
+                .product(name: "BoostMove", package: "boost-move-spm"),
+            ],
             path: "Sources/BoostIntrusive",
         )
     ],

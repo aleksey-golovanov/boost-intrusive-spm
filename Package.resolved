@@ -1,0 +1,15 @@
+{
+  "originHash" : "779bec6d7ab5ecb45625f15ef9c662111835fe90b0c8985d2b07b6f8abb71d54",
+  "pins" : [
+    {
+      "identity" : "boost-move-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/aleksey-golovanov/boost-move-spm.git",
+      "state" : {
+        "revision" : "2b4e73b9e2aa1cac9fc13057a9f72d61acecc40e",
+        "version" : "1.89.0"
+      }
+    }
+  ],
+  "version" : 3
+}
